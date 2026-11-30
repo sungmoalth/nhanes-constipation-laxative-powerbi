@@ -6,8 +6,7 @@ Exploratory dashboard on how reported constipation frequency relates to laxative
 
 ### Overview
 ![Overview](overview_bowel.png)---
-### Overview
-![Overview](overview_bowel.png)
+
 
 ### Detail
 ![Detail](detail_bowel.png)
