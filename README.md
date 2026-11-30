@@ -6,7 +6,13 @@ Exploratory dashboard on how reported constipation frequency relates to laxative
 
 ### Overview
 ![Overview](overview_bowel.png)---
+### Overview
+![Overview](overview_bowel.png)
 
+### Detail
+![Detail](detail_bowel.png)
+
+---
 ## Business question
 
 Among adults who report constipation, how common is recent laxative use — and does use line up with *low* symptom burden?
